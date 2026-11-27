@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Belajar fisika dasar melalui materi sederhana, simulasi interaktif, dan latihan soal.">
+    <title>FisikaLab — Fisika jadi masuk akal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header><a class="brand" href="#"><span class="brand-icon">✳</span> Fisika<span>Lab</span></a>
+        <nav><a href="#materi">Materi</a><a href="#laboratorium">Laboratorium</a><a href="#latihan">Latihan soal</a>
+        </nav><span class="nav-note">Ruang belajar untuk rasa ingin tahu</span>
+    </header>
+    <main>
+        <section class="hero">
+            <div>
+                <div class="eyebrow"><span></span> MULAI DARI HAL SEDERHANA</div>
+                <h1>Fisika ada<br>di <em>sekitarmu.</em></h1>
+                <p>Dari sepeda yang melaju hingga lampu yang menyala.<br class="desktop"> Pahami cara dunia bekerja,
+                    satu konsep setiap hari.</p>
+                <div class="actions"><a class="button primary" href="#materi">Mulai belajar</a><a
+                        class="button secondary" href="#laboratorium">Coba simulasi <span>↗</span></a></div>
+                <div class="hero-foot"><span>Untuk pemula</span><i></i><span>Belajar dengan
+                        mencoba</span><i></i><span>Tanpa ribet</span></div>
+            </div>
+            <div class="hero-art" aria-label="Ilustrasi lintasan parabola bola"><span class="art-label">FISIKA DALAM
+                    KEHIDUPAN</span><svg viewBox="0 0 520 310" role="img"
+                    aria-label="Bola bergerak mengikuti lintasan parabola">
+                    <defs>
+                        <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+                            <circle cx="1" cy="1" r="1" fill="#bfd0c9" />
+                        </pattern>
+                        <radialGradient id="ball">
+                            <stop stop-color="#e4ef91" />
+                            <stop offset="1" stop-color="#aac443" />
+                        </radialGradient>
+                    </defs>
+                    <rect width="520" height="310" fill="url(#grid)" />
+                    <path d="M42 262 Q240 -124 449 262" stroke="#528775" stroke-width="2" stroke-dasharray="6 7"
+                        fill="none" />
+                    <path d="M30 264H490" stroke="#698779" stroke-width="2" />
+                    <ellipse cx="256" cy="267" rx="38" ry="7" fill="#b9cabc" opacity=".5" />
+                    <circle cx="256" cy="73" r="28" fill="url(#ball)" />
+                    <path d="M255 108V164m0 0-6-9m6 9 6-9" fill="none" stroke="#2c6552" stroke-width="2" /><text x="271"
+                        y="145" fill="#2c6552" font-size="17" font-style="italic">g</text>
+                    <circle cx="89" cy="186" r="8" fill="#7ca68c" opacity=".4" />
+                    <circle cx="418" cy="207" r="8" fill="#7ca68c" opacity=".4" /><text x="40" y="291" fill="#6e8679"
+                        font-size="13">0</text><text x="457" y="291" fill="#6e8679" font-size="13">jarak</text>
+                </svg>
+                <div class="art-caption"><span>Kenapa bola kembali jatuh?</span><b>Halo, gravitasi.</b></div><span
+                    class="formula-sticker">F = m · a</span>
+            </div>
+        </section>
+        <section class="foundations" id="dasar">
+            <div class="section-top">
+                <div>
+                    <div class="eyebrow">BEKAL SEBELUM MULAI</div>
+                    <h2>Belajar fisika dari cara berpikirnya.</h2>
+                </div>
+                <p>Baca berurutan atau buka bagian yang kamu perlukan.</p>
+            </div>
+            <p>Fisika mempelajari materi, energi, gerak, dan interaksinya. Kita mulai dengan mengamati kejadian, memilih
+                besaran yang dapat diukur, lalu memakai model dan rumus untuk menjelaskan hubungan di antara besaran
+                itu. Rumus akan lebih mudah dipahami jika kamu tahu arti setiap simbol dan kapan rumus tersebut berlaku.
+            </p>
+            <div class="foundation-grid">
+                <details open>
+                    <summary>Besaran dan satuan: angka harus punya arti</summary>
+                    <p>Besaran adalah sesuatu yang dapat diukur, seperti panjang, massa, dan waktu. Satuan adalah
+                        pembandingnya. “Panjang 5” belum jelas; “panjang 5 meter” sudah memberi informasi yang lengkap.
+                    </p>
+                    <p>Dalam materi ini, kita memakai satuan SI: meter (m), kilogram (kg), sekon (s), dan ampere (A).
+                        Besaran turunan menggabungkan satuan-satuan tersebut. Kelajuan memakai m/s dan percepatan
+                        memakai m/s².</p>
+                    <p><strong>Skalar</strong> cukup dinyatakan dengan nilai dan satuan, seperti massa dan waktu.
+                        <strong>Vektor</strong> juga membutuhkan arah, seperti perpindahan, kecepatan, dan gaya.</p>
+                </details>
+                <details>
+                    <summary>Konversi satuan tanpa bingung</summary>
+                    <div class="table-wrap">
+                        <table>
+                            <tr>
+                                <th>Dari</th>
+                                <th>Menjadi</th>
+                                <th>Contoh</th>
+                            </tr>
+                            <tr>
+                                <td>km ke m</td>
+                                <td>Kalikan 1.000</td>
+                                <td>1,2 km = 1.200 m</td>
+                            </tr>
+                            <tr>
+                                <td>cm ke m</td>
+                                <td>Bagi 100</td>
+                                <td>50 cm = 0,5 m</td>
+                            </tr>
+                            <tr>
+                                <td>gram ke kg</td>
+                                <td>Bagi 1.000</td>
+                                <td>250 g = 0,25 kg</td>
+                            </tr>
+                            <tr>
+                                <td>menit ke s</td>
+                                <td>Kalikan 60</td>
+                                <td>3 menit = 180 s</td>
+                            </tr>
+                            <tr>
+                                <td>km/jam ke m/s</td>
+                                <td>Bagi 3,6</td>
+                                <td>36 km/jam = 10 m/s</td>
+                            </tr>
+                            <tr>
+                                <td>mA ke A</td>
+                                <td>Bagi 1.000</td>
+                                <td>500 mA = 0,5 A</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <p>Mengapa dibagi 3,6? Karena 1 km = 1.000 m dan 1 jam = 3.600 s, sehingga 1 km/jam = 1.000/3.600
+                        m/s. Untuk mengubah m/s ke km/jam, kalikan 3,6.</p>
+                </details>
+                <details>
+                    <summary>Langkah menyelesaikan soal</summary>
+                    <ol>
+                        <li><strong>Pahami kejadian:</strong> apa yang sedang bergerak atau berubah?</li>
+                        <li><strong>Tulis diketahui dan ditanya:</strong> sertakan satuannya.</li>
+                        <li><strong>Samakan satuan:</strong> misalnya gram menjadi kilogram.</li>
+                        <li><strong>Pilih rumus yang sesuai:</strong> periksa syaratnya, seperti gaya searah
+                            perpindahan.</li>
+                        <li><strong>Masukkan angka:</strong> kerjakan pangkat sebelum perkalian dan pembagian.</li>
+                        <li><strong>Periksa hasil:</strong> tulis satuan, arah jika diperlukan, dan arti jawabannya.
+                        </li>
+                    </ol>
+                    <p>Contoh pemeriksaan: jarak dibagi waktu harus menghasilkan satuan m/s. Jika hasil satuannya m × s,
+                        ada langkah yang perlu diperbaiki.</p>
+                </details>
+                <details>
+                    <summary>Cara memakai website ini</summary>
+                    <ol>
+                        <li>Mulai dari Gerak & Kelajuan, lalu lanjutkan ke Gaya, Energi, dan Listrik.</li>
+                        <li>Buka kartu materi. Baca konsepnya sebelum contoh hitung.</li>
+                        <li>Coba jawab “Cek pemahaman” sebelum membuka jawabannya.</li>
+                        <li>Masuk ke laboratorium. Ubah satu angka, pertahankan angka lain, lalu amati hasilnya.</li>
+                        <li>Kerjakan kuis dan baca pembahasan, termasuk ketika jawabanmu benar.</li>
+                    </ol>
+                    <p>Tidak perlu menyelesaikan semuanya sekaligus. Satu topik yang benar-benar dipahami lebih berguna
+                        daripada banyak rumus yang sekadar dihafal.</p>
+                </details>
+            </div>
+        </section>
+        <section id="materi">
+            <div class="section-top">
+                <div>
+                    <div class="eyebrow">PAHAMI DASARNYA</div>
+                    <h2>Konsep kecil, pemahaman besar.</h2>
+                </div>
+                <p>Penjelasan lengkap, contoh bertahap, dan cek pemahaman.</p>
+            </div>
+            <div class="topic-grid" id="topics"></div>
+        </section>
+        <section class="lab" id="laboratorium">
+            <div class="lab-intro">
+                <div class="eyebrow">LABORATORIUM INTERAKTIF</div>
+                <h2>Jangan cuma hafal.<br>Coba sendiri.</h2>
+                <p>Ubah angkanya dan lihat apa yang terjadi.<br>Rumus jadi lebih mudah saat kamu mencobanya.</p>
+                <div class="lab-tabs" role="group" aria-label="Pilih kalkulator"><button class="active"
+                        data-mode="speed">Kelajuan</button><button data-mode="force">Gaya</button><button
+                        data-mode="energy">Energi</button><button data-mode="electric">Listrik</button></div>
+                <div class="tip"><span>✧</span>
+                    <p id="lab-tip"></p>
+                </div>
+            </div>
+            <div class="calculator">
+                <div class="calc-head"><span id="calc-title"></span><span class="pill">COBA & PAHAMI</span></div>
+                <div class="formula" id="formula"></div>
+                <div class="inputs"><label><span id="label-a"></span>
+                        <div><input id="a" type="number" min="0" step="any" value="100"><span id="unit-a"></span></div>
+                    </label><label><span id="label-b"></span>
+                        <div><input id="b" type="number" min="0" step="any" value="20"><span id="unit-b"></span></div>
+                    </label></div>
+                <div class="result" aria-live="polite"><span id="result-label"></span><strong id="result"></strong>
+                    <p id="steps"></p>
+                </div>
+                <div class="track" aria-hidden="true">
+                    <div id="rider">🚲</div>
+                    <div class="track-line"></div>
+                </div>
+                <p class="sim-note" id="sim-note">Ilustrasi gerak · bukan skala jarak sebenarnya</p><button
+                    class="reset" id="reset">Atur ulang angka</button>
+            </div>
+        </section>
+        <section id="latihan">
+            <div class="section-top">
+                <div>
+                    <div class="eyebrow">CEK PEMAHAMANMU</div>
+                    <h2>Sedikit latihan, makin paham.</h2>
+                </div><span class="quiz-progress" id="quiz-progress"></span>
+            </div>
+            <div class="quiz">
+                <div><span class="pill" id="quiz-topic"></span>
+                    <h3 id="question"></h3>
+                    <p>Pilih jawaban yang menurutmu tepat.</p>
+                </div>
+                <div>
+                    <div id="answers"></div>
+                    <p id="feedback" aria-live="polite"></p><button class="button primary" id="next" hidden>Soal
+                        berikutnya</button>
+                </div>
+            </div>
+        </section>
+        <footer><a class="brand" href="#">✳ FisikaLab</a>
+         <div>
+  <h3>Kelompok 6</h3>
+  <p>Anggota: Nelvin, Beby, Refly, Faiz, dan Arif</p>
+</div>
+            <p>Dunia penuh pertanyaan. Mulai dengan rasa ingin tahu.</p><span>Dibuat untuk belajar, bukan sekadar
+                menghafal.</span>
+        </footer>
+    </main>
+    <dialog id="lesson"><button class="close" aria-label="Tutup materi">✕</button>
+        <div id="lesson-content"></div><button class="button primary" id="try-lab">Coba di laboratorium</button>
+    </dialog>
+    <script src="lessons.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
